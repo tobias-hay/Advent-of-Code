@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "p1": "node p1.js"
+    "p1": "node p1.js",
+    "p2": "node p2.js"
   },
   "keywords": [],
   "author": "",
