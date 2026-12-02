@@ -1,3 +1,11 @@
 */*/input.txt
 */*/node_modules
-*/*/inputs/**
+**/inputs/**
+
+# Rust
+**/debug/**
+**/target/**
+**/*.rs.bk
+**/*.pdb
+**/mutants.out*/
+**/rustc-ice-*.txt
